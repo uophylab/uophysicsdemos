@@ -9,31 +9,29 @@ card_picture: IMG_1714.JPG
 {% picture IMG_1714.JPG %}
 
 ### Description ###
-A conductive-coated ping pong ball placed between two parallel metal plates. One of the plates is connected to a Van de Graaff generator and the other grounded. The ball bounces rapidly back and forth between the plates, shuttling electric charge across the gap.
+A lightweight conductive ball placed inside a curved, dish-shaped bottom metal plate continuously rolls and orbits around the perimeter when a flat top metal plate is suspended parallel above it and connected to a Van de Graaff generator.
 
 ### Equipment ###
 * Van de Graaff generator
-* Two parallel metal plates on insulated stands
-* Conductive ping pong ball (coated in graphite/nickel paint or wrapped smoothly in aluminum foil)
-* Non-conducting thread (silk or nylon) and support stand
-* Two insulated high-voltage wire leads (alligator clips)
+* Conductive-coated ping pong ball in a curved capacitor
+* Two insulated high-voltage wire leads
 * Grounding wand
 
 ### Instruction ###
-* Initial setup: Position the two metal plates parallel to each other roughly 10 to 15 cm apart. Suspend the conductive ping pong ball from a support stand using non-conducting thread so it hangs freely midway between the two plates.
-* Wiring the plates: Connect one plate directly to the Van de Graaff dome using an insulated wire lead, and connect the second plate to electrical ground (such as the ground terminal on the Van de Graaff base).
-* Starting the shuttle: Turn on the Van de Graaff generator. Gently nudge the ball toward one plate if needed; once it touches a plate, watch it bounce continuously back and forth between the two plates at high speed.
-* Shutting down: Turn off the Van de Graaff generator and touch the grounding wand to the dome and the high-voltage plate. The ball will gradually lose momentum and come to rest in the center.
+* Place the concave metal dish flat on the table and connect it to the ground terminal of the Van de Graaff generator. Suspend the flat top metal plate horizontally a few centimeters directly above the dish using an insulating stand, and wire it to the Van de Graaff dome.
+* Set the conductive ping pong ball inside the curved bottom dish so it rests near the outer edge of the gap between the two plates.
+* Turn on the Van de Graaff generator. As high voltage builds up on the top plate, the ball will jump up to touch the top plate, drop back down, and begin rapidly rolling around the circular perimeter of the curved dish in a continuous loop.
+* Turn off the Van de Graaff generator and touch the grounding wand to the dome and top plate. The ball will lose energy and roll to a stop at the bottom center of the dish.
 
 {% include youtubePlayer.html id="USHQKj3sb-I" %}
 
+
 ### Physics ###
-Connecting one plate to the Van de Graaff generator and the other to ground establishes a strong, uniform electric field ($E$) across the gap between them. When the neutral conductive ball touches the high-voltage plate, it acquires the same polarity of net electric charge through conduction. Because like charges repel and opposite charges attract, the electric field exerts an electrostatic force ($F = qE$) that pushes the ball away from the charged plate and pulls it toward the grounded plate. When the ball strikes the grounded plate, its excess charge drains to ground—and it immediately acquires an opposite induced charge—reversing the electrostatic force and accelerating it back toward the high-voltage plate. This cycle repeats continuously, transferring discrete packets of charge across the gap with each bounce.
+The horizontal top plate and curved bottom dish form a parallel-plate capacitor with a strong vertical electric field between them. When the conductive ball touches the grounded bottom dish, it acquires an induced charge opposite to the high-voltage top plate and is pulled upward. Upon striking the top plate, the ball immediately takes on the top plate's polarity by conduction, causing it to be repelled downward back onto the curved dish. Because the bottom dish is curved, the ball lands off-center on a sloped surface; as it repeatedly bounces vertically between the two plates, the angled rebounds and slight radial asymmetry in the electric field impart a horizontal tangential impulse that drives the ball into a continuous circular orbit around the dish.
 
 ### Concepts ###
-* Electrostatic shuttle (charge transfer): a conductive object oscillating between two electrodes of different electric potential carries discrete amounts of charge from the high-voltage source to ground, acting as a mechanical electric current.
-* Charging by conduction and induction: contact with a charged plate transfers net charge, while contact with a grounded plate neutralizes and induces the opposite charge.
-* Force in an electric field: a charged object placed between parallel plates experiences a constant horizontal force proportional to its net charge and the electric field strength ($F = qE$).
+* Electrostatic attraction and repulsion accelerate the ball vertically between plates, while the curved geometry converts vertical bounces into sustained circular motion.
+* Two parallel conducting surfaces separated by an air gap store electrical energy and create a strong electric field capable of doing mechanical work.
 
 ### Keywords ###
-Electrostatic shuttle, Parallel plates, Van de Graaff, Ping pong ball, Electrostatics, Electric field, Conduction, Charge transfer
+Electrostatic motor, Parallel plates, Van de Graaff, Rolling ball, Charge shuttle, Capacitor, Electrostatics, Electric field
