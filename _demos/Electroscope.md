@@ -3,7 +3,7 @@ title: Electroscope
 pira: 1D50.20
 category: e-and-m
 subcategory: "Electrostatics"
-card_picture: IMG_1639.JPG
+card_picture: electroscope.png
 ---
 
 {% picture electroscope.png %}
