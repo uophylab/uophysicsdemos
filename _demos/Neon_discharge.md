@@ -6,6 +6,8 @@ subcategory: "Electrostatics"
 card_picture: 0676.jpg
 ---
 
+{% picture  0676.jpg %}
+
 ### Description ###
 A handheld neon or fluorescent glass discharge tube lights up brightly without any wires when brought near a running Van de Graaff generator, glowing along the section held between the charged dome and the demonstrator's hand.
 
