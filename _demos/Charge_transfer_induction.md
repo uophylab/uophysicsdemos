@@ -25,7 +25,7 @@ Two neutral metal spheres on insulating stands are placed in contact, polarized 
 {% picture 1942.jpg %}
 {% include youtubePlayer.html id="dHm8Ay-7Iq4" %}
 
-### Electroscope and induction ###
+### Electrophorus and induction ###
 {% picture IMG_2492.JPG %}
 {% include youtubePlayer.html id="mUTm7nOr4fg" %}
 
