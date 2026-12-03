@@ -38,6 +38,9 @@ A Van de Graaff generator uses a moving insulating belt to accumulate a high-vol
 ### Polarizing balloon ###
 {% picture IMG_1744.JPG %}
 {% include youtubePlayer.html id="2keAVQe3C6E" %}
+### Electrostatic pinwheel ###
+{% picture IMG_1755.JPG %}
+{% include youtubePlayer.html id="ker4c1VklBU" %}
 
 
 
