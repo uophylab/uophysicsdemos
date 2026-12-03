@@ -24,7 +24,11 @@ A charged metal sphere lowered inside an insulated hollow metal cup connected to
 
 ### Gauss's Law ###
 {% picture IMG_2518.JPG %}
-{% include youtubePlayer.html id="dHm8Ay-7Iq4" %}
+
+<video width="100%" controls>
+  <source src="{{ site.baseurl }}/assets/videos/Gauss.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
 ### Faraday Cage ###
 {% picture IMG_2513.JPG %}
