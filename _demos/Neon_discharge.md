@@ -3,7 +3,7 @@ title: Neon Discharge
 pira: 1D50.20
 category: e-and-m
 subcategory: "Electrostatics"
-card_picture: 0667.jpg
+card_picture: 0676.jpg
 ---
 
 ### Description ###
