@@ -1,5 +1,5 @@
 ---
-title:Charge transfer and Induction
+title: Charge transfer and Induction
 pira: 1D50.20
 category: e-and-m
 subcategory: "Electrostatics"
@@ -23,7 +23,12 @@ Two neutral metal spheres on insulating stands are placed in contact, polarized 
 * Pull the charged rod completely away from the setup.
 * Bring Sphere A near the electroscope and observe the needle deflect. Ground the electroscope, then bring Sphere B near it to see a similar deflection—confirming both spheres now hold net static charges without ever touching the rod. (Alternatively, charge the electroscope with the rod first to verify that one sphere attracts/collapses the needle while the other increases its deflection.)
 
+### Charge transfer by contact ###
 {% include youtubePlayer.html id="dHm8Ay-7Iq4" %}
+
+### Electroscope and induction ###
+{% include youtubePlayer.html id="mUTm7nOr4fg" %}
+
 
 
 ### Physics ###
