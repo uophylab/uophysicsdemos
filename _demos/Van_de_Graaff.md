@@ -6,12 +6,6 @@ subcategory: "Electrostatics"
 card_picture: IMG_1639.JPG
 ---
 
-
-{% picture IMG_1639.JPG %}
-{% picture IMG_1635.JPG %}
-{% picture IMG_1645.JPG %}
-{% picture IMG_1650.JPG %}
-
 ### Description ###
 A Van de Graaff generator uses a moving insulating belt to accumulate a high-voltage static electric charge on a hollow metal dome, producing visible sparks when approached by a grounded discharge wand.
 
@@ -28,15 +22,22 @@ A Van de Graaff generator uses a moving insulating belt to accumulate a high-vol
 * Touch the grounding wand directly against the main dome, switch off the motor while keeping the wand in contact, and hold it there for a few seconds until the belt stops completely to ensure no residual charge remains.
 
 ### Wheat puffs ###
+{% picture IMG_1639.JPG %}
 {% include youtubePlayer.html id="WGNDg2RqLTg" %}
 ### Electrostatic hair ###
+{% picture IMG_1635.JPG %}
 {% include youtubePlayer.html id="OmQ0XRrM0SQ" %}
 ### Al plates ###
+{% picture IMG_1645.JPG %}
 {% include youtubePlayer.html id="0B7GaLcXy9Q" %}
 ### Parallel plates accelerator ###
+{% picture IMG_1650.JPG %}
 {% include youtubePlayer.html id="31ICHnaFnJ8" %}
 ### Electroscope ###
 {% include youtubePlayer.html id="nrwRiUWUENA" %}
+### Polarizing balloon ###
+{% picture IMG_1744.JPG %}
+{% include youtubePlayer.html id="2keAVQe3C6E" %}
 
 
 
