@@ -6,8 +6,6 @@ subcategory: "Electrostatics"
 card_picture: 1942.jpg
 ---
 
-{% picture 1942.jpg %}
-
 ### Description ###
 Two neutral metal spheres on insulating stands are placed in contact, polarized by bringing a charged rod near one side, and then separated before the rod is removed—leaving the two spheres with permanent equal and opposite charges that can be verified with an electroscope.
 
@@ -24,9 +22,11 @@ Two neutral metal spheres on insulating stands are placed in contact, polarized 
 * Bring Sphere A near the electroscope and observe the needle deflect. Ground the electroscope, then bring Sphere B near it to see a similar deflection—confirming both spheres now hold net static charges without ever touching the rod. (Alternatively, charge the electroscope with the rod first to verify that one sphere attracts/collapses the needle while the other increases its deflection.)
 
 ### Charge transfer by contact ###
+{% picture 1942.jpg %}
 {% include youtubePlayer.html id="dHm8Ay-7Iq4" %}
 
 ### Electroscope and induction ###
+{% picture IMG_2492.JPG %}
 {% include youtubePlayer.html id="mUTm7nOr4fg" %}
 
 
