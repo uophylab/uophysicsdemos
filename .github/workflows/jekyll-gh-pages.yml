@@ -31,17 +31,19 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libvips-tools
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          bundler-cache: true # runs 'bundle install' and caches installed gems automatically
-          cache-version: 1 # Increment this number if you need to re-download cached gems
-          ruby-version: 3.4
+          bundler-cache: true
+          cache-version: 2
+          ruby-version: '3.4'
+      - name: Install missing Ruby 3.4 default gems
+        run: bundle add bigdecimal --skip-install || gem install bigdecimal
       - name: Setup Pages
         id: pages
-        uses: actions/configure-pages@v5
-      - run: bundle exec jekyll build --baseurl ${{ steps.pages.outputs.base_path }} --trace # defaults output to '/_site'
+        uses: actions/configure-pages@v6
+      - run: bundle exec jekyll build --baseurl ${{ steps.pages.outputs.base_path }} --trace
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
