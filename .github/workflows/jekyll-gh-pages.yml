@@ -39,7 +39,9 @@ jobs:
           cache-version: 2
           ruby-version: '3.4'
       - name: Install missing Ruby 3.4 default gems
-        run: bundle add bigdecimal --skip-install || gem install bigdecimal
+        run: |
+          bundle add bigdecimal
+          bundle install
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
